@@ -1,0 +1,5 @@
+{
+  "headers": [
+    { "source": "/(.*)\\.(png|jpe?g|wav|mp3|ttf)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=86400" } ] }
+  ]
+}
